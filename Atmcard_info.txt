@@ -1,0 +1,2 @@
+Cardholder Name = nir ,Card Number = 123, Expire Date = 34,Card type =debit ,Pin =1234
+ 

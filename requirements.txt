@@ -1,0 +1,2 @@
+pygame-ce==2.5.8   # desktop dev; the Android build uses python-for-android's pygame recipe
+pillow==13.0.0     # only for iterations/review_harness.py
